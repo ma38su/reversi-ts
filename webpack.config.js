@@ -7,7 +7,7 @@ module.exports = {
   },
   devtool: 'inline-source-map',
   devServer: {
-    contentBase: './docs'
+    static: './docs'
   },
   plugins: [
     new HtmlWebpackPlugin({
